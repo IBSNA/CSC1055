@@ -1,0 +1,20 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "build WeightedGraph",
+            "type": "shell",
+            "command": "gcc",
+            "args": [
+                "-g",
+                "WeightedGraph.c",
+                "-o",
+                "WeightedGraph"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            }
+        }
+    ]
+}
